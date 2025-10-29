@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Instalación</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body { font-family: system-ui, Arial; margin: 2rem; max-width: 900px; }
+    code, pre { background: #f6f8fa; padding: 2px 6px; border-radius: 6px; }
+    pre { padding: 12px; overflow-x: auto; }
+    a { color: #1e88e5; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <h1>Instrucciones de Instalación</h1>
+  <ol>
+    <li>Instalar Python 3.10+.</li>
+    <li>Crear entorno virtual:
+      <pre>python -m venv .venv</pre>
+    </li>
+    <li>Activar entorno:
+      <pre>.\.venv\Scripts\Activate.ps1</pre>
+      Si PowerShell bloquea scripts:
+      <pre>Set-ExecutionPolicy -Scope CurrentUser RemoteSigned</pre>
+    </li>
+    <li>Instalar dependencias:
+      <pre>pip install -r requirements.txt</pre>
+    </li>
+    <li>Ejecutar servidor:
+      <pre>uvicorn app.main:app --reload</pre>
+    </li>
+  </ol>
+  <p><a href="/">Volver al inicio</a></p>
+</body>
+</html>
